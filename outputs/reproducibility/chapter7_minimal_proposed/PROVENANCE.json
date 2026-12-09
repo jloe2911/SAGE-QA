@@ -1,0 +1,31 @@
+{
+  "archive_status": "proposed_unpublished",
+  "repository_commit": "75010ef4dffde3fcbd89cc8669da3d63423924b0",
+  "repository_branch": "feature/symbolic-coefficients-original-v1",
+  "authoritative_result": {
+    "root": "outputs/final_results/symbolic_coefficients_original_v1_test_end_to_end",
+    "method": "sageqa_optimized",
+    "setting": "adaptive",
+    "questions": 4249,
+    "answer_em": 0.6167461802112467,
+    "answer_f1": 0.6959930025623464
+  },
+  "non_authoritative_earlier_result": {
+    "root": "outputs/final_results/final_manuscript_test_end_to_end",
+    "method": "final_sageqa",
+    "setting": "adaptive",
+    "answer_f1": 0.6914359227511946
+  },
+  "scorer_revision": {
+    "repository_snapshot": "75010ef4dffde3fcbd89cc8669da3d63423924b0",
+    "last_modifying_commit": "4070ff56d2ddaa19365aa68e4d34bb9339a0186c",
+    "ontology_scorer_sha256": "pending_packaging",
+    "hotpot_scorer_sha256": "pending_packaging"
+  },
+  "unresolved_provenance": [
+    "The optimized outputs and optimized generation/stagewise drivers are not commit-bound in the inspected checkout.",
+    "The standalone optimized retrieval artifact is absent locally; only its hash and embedded selected supports remain.",
+    "The selected symbolic-coefficients artifact is absent locally; only its recorded hash remains.",
+    "The existing GitHub v1.0-reproducible release is not immutable and predates these authoritative optimized artifacts."
+  ]
+}

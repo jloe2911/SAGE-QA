@@ -1,0 +1,10 @@
+path_or_component,reason,known_sha256,recovery_or_note
+data/,Raw benchmark data excluded from minimal archive and subject to component licenses,,Obtain from the original dataset releases at the frozen versions
+checkpoints/,Not required to verify frozen predictions or reported tables,,Required only to rerun model inference which is outside this archive
+outputs/final_results/symbolic_coefficients_original_v1_test,Standalone optimized retrieval artifact is absent locally,770ef934fca43279b875a5c711765d7771f600fdcfd382590070d2d166293264,Recover from the original SAGEQA_GPU_handoff if retained; selected supports survive in authoritative frozen records
+selected_coefficients.json,Selected symbolic-coefficients artifact is absent locally,9cc3d4b870721964d335c21605aeaf1134650aa53fc07397f467654a68e74f8b,Recover from the original GPU handoff or optimization output
+outputs/final_results/final_manuscript_test_end_to_end,Earlier 0.6914359227511946 freeze excluded as non-authoritative,,Its comparison is preserved in audit/evaluation_reconciliation.csv and audit_evidence.json
+outputs/final_results/final_manuscript_baselines_test_end_to_end/predictions.jsonl,Raw Full Context model responses are not needed for table verification and increase redistribution exposure,2fec835e829cc532183cff202456f3e6647872b140416e33b82b0893c3521a43,Per-example scored results and manifests are included
+outputs/final_results/final_manuscript_baselines_test_end_to_end/frozen_reader_inputs.jsonl,Large dataset-derived Full Context inputs excluded from minimal archive,,Per-example scored results and lineage manifests are included
+outputs/development_runs/,Development fitting artifacts excluded from frozen-result verification,,Configuration lineage hashes remain in included manifests and reports
+CORE-LLM-Bench v1.1.1 benchmark payload,Comparison source dataset excluded; only derived overlap audit included,,Obtain the immutable v1.1.1 release separately
